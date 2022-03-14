@@ -5,11 +5,11 @@ For the purposes of this document, we will use the following terms
 * **Parent Object** - This refers to the SObject on whose lightning record page you are trying to display this component and who is related to the _Child SObject_ using either Lookup or Master-Detail relationship
 
 ## Permissions
-You can assign the permission set **SObjectList Component Access** to the appropriate users / permission set groups to ensure the component can be accessed
+You can assign the permission set `SObjectList Component Access` to the appropriate users / permission set groups to ensure the component can be accessed
 
 ## Creating a new Component
 
-For creating a new component, select the **SObject Related List** Component from the component pane. Please note that the component only works with _lightning__RecordPage_ at the moment
+For creating a new component, select the `SObject Related List` Component from the component pane. Please note that the component only works with _lightning__RecordPage_ at the moment
 
 ![New Component](https://github.com/vipultaylor/Related-SObject-List/blob/master/images/new-component.png)
 
