@@ -60,3 +60,6 @@ Please note that the component respects the object level permissions. And if the
 
 #### Primary Relationship Field Name
 When creating a new Child SObject record using the New button on this component, you can populate the Parent SObject recorded by providing the fieldname in this setting. For example, use the value `Customer_Account__c` if you want the Customer Account to be pre-populated when clicking the New button
+
+#### Z-Index
+To ensure the custom popovers for record link hovers work correctly, ensure that the z-index value is set. If you have multiple components of this type on the page, ensure that the z-index value is progressively decreasing. For example - for the first component set the value at 100, for the second - set it at 99 and so on
